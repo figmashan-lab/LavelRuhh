@@ -1,0 +1,6 @@
+{
+  "name": "LavelRuhh",
+  "description": "LavelRuhh — গহনা, ড্রেস, বেবি ড্রেস, হিজাব এবং তাঁতের শাড়ির এক্সক্লুসিভ বাংলা বুটিক স্টোর ও গুগল ড্রাইভ/হোয়াটসঅ্যাপ অর্ডার সিস্টেম।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
